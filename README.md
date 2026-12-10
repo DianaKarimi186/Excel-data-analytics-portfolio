@@ -64,10 +64,6 @@ Analysed fictional sales transactions for Karibu Retail Ltd. and developed an in
 
 ## About Me
 
-## About Me
-
-## About Me
-
 I have a background in Software Engineering and a growing interest in data analytics and business intelligence. 
 I enjoy using technology to solve everyday problems, working with data and finding meaningful insights that can help businesses make better decisions. 
 I'm particularly interested in building practical solutions that make work easier and more efficient.
