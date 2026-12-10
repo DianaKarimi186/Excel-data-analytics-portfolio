@@ -6,6 +6,8 @@ Welcome to my Data Analytics Portfolio! This repository showcases three practica
 
 ### 1. School Fees Management System
 
+![School Fees Management Dashboard](Project%201%20School%20Fees%20Management%20Dashboard/Dashboard%20screenshot.png)
+
 **Tools:** Microsoft Excel, formulas, data validation and dashboard reporting.
 
 **Project Overview:**
@@ -20,6 +22,8 @@ A school fees management solution designed to organise student records, track te
 
 ### 2. Inventory Management System
 
+![Inventory Management Dashboard](Project%202%20Inventory%20Dashboard/Dashboard%20Screenshot.png)
+
 **Tools:** Microsoft Excel, formulas, conditional formatting and data validation.
 
 **Project Overview:**
@@ -33,6 +37,8 @@ An inventory management workbook designed to monitor stock levels, organise inve
 - Dashboard reporting
 
 ### 3. Sales Performance Dashboard
+
+![Sales Performance Dashboard](Project%203%20Sales%20Dashboard/Dashboard%20Screenshot.png)
 
 **Tools:** Microsoft Excel, Excel Tables, PivotTables, PivotCharts and formulas.
 
