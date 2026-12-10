@@ -6,8 +6,7 @@ Welcome to my Data Analytics Portfolio! This repository showcases three practica
 
 ### 1. School Fees Management System
 
-![School Fees Management Dashboard](Project%201%20School%20Fees%20Management%20Dashboard/Dashboard%20screenshot.png)
-
+![School Fees Management Dashboard](<escape>./Project%201%20School%20Fees%20Management%20Dashboard/Dashboard%20screenshot.png</escape>)
 **Tools:** Microsoft Excel, formulas, data validation and dashboard reporting.
 
 **Project Overview:**
