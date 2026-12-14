@@ -22,7 +22,7 @@ A school fees management solution designed to organise student records, track te
 
 ### 2. Inventory Management System
 
-![Inventory Management Dashboard](Project%202%20Inventory%20Dashboard/Dashboard%20Screenshot.png)
+![Inventory Dashboard](Project%202%20Inventory%20Dashboard/Dashboard%20Screenshot.png)
 
 **Tools:** Microsoft Excel, formulas, conditional formatting and data validation.
 
@@ -39,7 +39,8 @@ An inventory management workbook designed to monitor stock levels, organise inve
 
 ### 3. Sales Performance Dashboard
 
-![Sales Performance Dashboard](Project%203%20Sales%20Dashboard/Dashboard%20Screenshot.png)
+![Sales Dashboard](Project%203%20Sales%20Dashboard/Dashboard%20Screenshot.png)
+
 
 **Tools:** Microsoft Excel, Excel Tables, PivotTables, PivotCharts and formulas.
 
